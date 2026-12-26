@@ -1,0 +1,22 @@
+{
+  "schema": "licences/1",
+  "package": "vocalrie",
+  "read": "2026-12-25",
+  "licences": [
+    {
+      "id": "apache-2.0",
+      "name": "Apache License 2.0",
+      "class": "unrestricted",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+      "source_read": "https://huggingface.co/Zyphra/ZONOS3-Mini 2026-12-25",
+      "commercial_model_use": true,
+      "commercial_outputs": true,
+      "files": [
+        "zonos3-mini.safetensors"
+      ],
+      "terms": [
+        "Apache-2.0 preset voices. Optional voice cloning requires 18+ recorded revocable consent (Decision 30)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+/* Colorado Startups Brand v5.10.0 (Prism Light-Only, zero dark mode) */
+:root {
+  color-scheme: only light;
+  --c-ground: #FFFFFF;
+  --c-surface: #F2F4F8;
+  --c-stone: #E3E9ED;
+  --c-stone-edge: #AEC1CB;
+  --c-border: #6675A9;
+  --c-text: #001970;
+  --c-text-dim: #384C8F;
+  --c-gold: #FFD100;
+  --c-gold-ledge: #9E8107;
+  --c-accent: #6D47B8;
+  --c-mist: #F3EEFC;
+  --c-meadow: #03791F;
+  --c-meadow-mist: #E8F9E7;
+  --c-danger: #C3002F;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+  background: var(--c-ground);
+  color: var(--c-text);
+  line-height: 1.5;
+}
+code, pre { font-family: "Atkinson Hyperlegible Mono", ui-monospace, monospace; }
+.shell { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+.hero {
+  background: var(--c-mist);
+  border: 2px solid var(--c-text);
+  border-radius: 14px;
+  box-shadow: 0 4px 0 var(--c-stone-edge);
+  padding: 20px;
+  margin-bottom: 18px;
+}
+.eyebrow {
+  display: inline-block;
+  background: var(--c-ground);
+  border: 1px solid var(--c-accent);
+  color: var(--c-accent);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.panel {
+  background: var(--c-surface);
+  border: 2px solid var(--c-border);
+  border-radius: 14px;
+  box-shadow: 0 4px 0 var(--c-stone-edge);
+  padding: 18px;
+  margin-bottom: 16px;
+}
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 10px 0; }
+button, select {
+  font: inherit;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 2px solid var(--c-border);
+  background: var(--c-ground);
+  color: var(--c-text);
+}
+button { cursor: pointer; font-weight: 700; }
+button.primary { background: var(--c-gold); border-color: var(--c-text); box-shadow: 0 3px 0 var(--c-gold-ledge); }
+button:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: none; }
+.consent {
+  background: #FAF3DD;
+  border: 2px solid var(--c-gold-ledge);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 10px 0;
+}
+.status { font-weight: 700; color: var(--c-meadow); }
+.status[data-state="locked"] { color: var(--c-danger); }
+pre.payload {
+  background: var(--c-ground);
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 12px;
+}
+.meta { color: var(--c-text-dim); font-size: 13px; }
+.consent-item { display: block; margin: 4px 0; }

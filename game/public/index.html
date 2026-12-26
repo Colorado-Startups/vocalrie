@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="only light" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <title>Vocalrie (VOH-kul-ree)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <span class="eyebrow">Colympus Creative Hero Agent · Sample Mode ($0, 0 XP)</span>
+      <h1>Vocalrie: Voice Herald</h1>
+      <p>Multilingual preset narration (43 languages, 27 presets, Apache-2.0) with Zyphra ZONOS3-Mini on Crusoe l40s-48gb.1x.</p>
+      <p class="meta"><strong>Disclosure:</strong> AI-powered Hero Agent. Zyphra ZONOS3-Mini is Apache-2.0 for preset voices. Optional voice cloning stays off by default behind Decision 30 18+ recorded consent.</p>
+    </header>
+    <section class="panel" aria-label="Mini-Game">
+      <h2>Mini-Game: Cadence Flight</h2>
+      <div id="miniGameHost"></div>
+      <p id="miniGameStatus" class="status"></p>
+      <pre id="miniGamePayload" class="payload"></pre>
+    </section>
+    <section class="panel" aria-label="Crusoe Cloud Runtime">
+      <h2>Buyer-Rented Crusoe Cloud l40s-48gb.1x Runtime</h2>
+      <p class="meta">Model: <code>Zyphra/ZONOS3-Mini</code> (8 GB VRAM goal, est. 8 GiB weights) · GPU: US$1.50/hr · Disk: US$0.08/GiB-month (128 GB OS + /workspace). Stop halts GPU billing; delete VM + disks to stop all billing.</p>
+      <p class="meta">Loopback only: <code>ssh -N -L 8188:127.0.0.1:8188 -o UserKnownHostsFile=launcher/.known_hosts-vocalrie ubuntu@&lt;public_ip&gt;</code></p>
+    </section>
+    <section class="panel" aria-label="Stage">
+      <h2>3D Terrace Stage (Click to Load)</h2>
+      <div class="controls">
+        <button id="loadStageBtn" type="button" class="primary">Load 3D Stage</button>
+        <span id="stageStatus" class="meta">Idle (Canvas 2D fallback ready)</span>
+      </div>
+      <canvas id="stageCanvas" width="480" height="200" hidden></canvas>
+    </section>
+  </main>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

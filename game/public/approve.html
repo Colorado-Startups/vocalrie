@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' ipc: http://ipc.localhost; connect-src ipc: http://ipc.localhost; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Vocalrie Approval</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <h1>Vocalrie Native Approval</h1>
+    <p id="seal-status">Verifying approval digest...</p>
+    <pre id="seal-payload">Waiting for approval payload...</pre>
+    <div class="controls">
+      <button id="btn-approve" type="button" disabled>Approve</button>
+      <button id="btn-cancel" type="button">Cancel</button>
+    </div>
+  </main>
+  <script type="module" src="approve.js"></script>
+</body>
+</html>

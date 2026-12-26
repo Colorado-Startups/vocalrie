@@ -1,0 +1,12 @@
+name: linux-build
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  linux:
+    uses: Colorado-Startups/character-kit/.github/workflows/linux-build.yml@v1.7.0
+    with:
+      app-dir: desktop-linux
