@@ -175,7 +175,7 @@ export function createWorkerHandler(opts = {}) {
       default: {
         name: "io.github.Colorado-Startups/vocalrie",
         title: "Vocalrie",
-        description: "Multilingual preset narration (43 languages, 27 presets, Apache-2.0) with Zyphra ZONOS3-Mini on Crus",
+        description: "Multilingual preset narration (43 langs, Apache-2.0) with ZONOS3-Mini on Crusoe l40s-48gb.1x.",
         version: '0.1.0',
         remoteUrl,
       },

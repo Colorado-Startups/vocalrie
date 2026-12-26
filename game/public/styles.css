@@ -83,3 +83,4 @@ pre.payload {
   font-size: 12px;
 }
 .meta { color: var(--c-text-dim); font-size: 13px; }
+.consent-item { display: block; margin: 4px 0; }

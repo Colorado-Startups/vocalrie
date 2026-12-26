@@ -70,7 +70,7 @@ function mountMiniGame() {
     const box = el('div', { class: 'consent', id: 'cloneConsentBox' });
     box.hidden = true;
     const mk = (id, text) => {
-      const l = el('label', { style: 'display:block;margin:4px 0;' });
+      const l = el('label', { class: 'consent-item' });
       const i = el('input', { type: 'checkbox', id });
       l.append(i, el('span', {}, ' ' + text));
       box.appendChild(l);
