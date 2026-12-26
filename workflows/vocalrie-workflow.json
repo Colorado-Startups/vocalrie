@@ -1,0 +1,16 @@
+{
+  "schema": "colympus-workflow/1",
+  "agent": "vocalrie",
+  "name": "Vocalrie",
+  "model": "Zyphra/ZONOS3-Mini",
+  "model_file": "zonos3-mini.safetensors",
+  "crusoe_vm_type": "l40s-48gb.1x",
+  "vram_goal_gb": 8,
+  "est_model_gib": 8,
+  "mini_game": "Cadence Flight",
+  "licence_id": "apache-2.0",
+  "ai_label_required": false,
+  "attribution_required": false,
+  "voice_cloning_default": false,
+  "verified_date": "2026-12-25"
+}

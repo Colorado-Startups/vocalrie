@@ -1,0 +1,11 @@
+{
+  "identifier": "main",
+  "description": "Main setup window capabilities (zero approval commands)",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "character-kit:default"
+  ]
+}
