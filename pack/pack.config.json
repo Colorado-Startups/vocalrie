@@ -1,26 +1,5 @@
 {
   "slug": "vocalrie",
-  "clientIds": [
-    "hermes",
-    "goose",
-    "openclaw",
-    "openhands",
-    "opencode",
-    "jan",
-    "anythingllm",
-    "ollama",
-    "claude",
-    "antigravity",
-    "openai",
-    "m365-copilot",
-    "grok",
-    "zed",
-    "devin",
-    "github-copilot",
-    "cursor",
-    "windsurf",
-    "lmstudio"
-  ],
   "serverJson": {
     "name": "io.github.Colorado-Startups/vocalrie",
     "title": "Vocalrie",
