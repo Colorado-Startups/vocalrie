@@ -45,7 +45,7 @@ test('vocalrie passes MCP, skeleton, game, strict CSP, and GLB conformance', asy
   assert.ok(buildMinimalGlb({ name: "Vocalrie" }).byteLength > 20);
 });
 
-test('vocalrie enforces Brand v5.10.0 light-only, 15 weight extensions, licences.json, and OSS purity', () => {
+test('vocalrie enforces Brand v6.1.0 light-only, 15 weight extensions, licences.json, and OSS purity', () => {
   const css = readFileSync(new URL('../game/public/styles.css', import.meta.url), 'utf8');
   assert.ok(css.includes('color-scheme: only light'));
   assert.equal(css.includes('data-theme="dark"'), false);
