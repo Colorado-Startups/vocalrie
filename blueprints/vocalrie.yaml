@@ -5,7 +5,7 @@ pronunciation: "VOH-kul-ree"
 tagline: "Multilingual preset narration (43 languages, 27 presets, Apache-2.0) with Zyphra ZONOS3-Mini on Crusoe l40s-48gb.1x."
 archetype: "workflow"
 repo_owner: "Colorado-Startups"
-kit_version: "1.7.0"
+kit_version: "1.9.0"
 disclosure: "AI-powered Hero Agent. Zyphra ZONOS3-Mini is Apache-2.0 for preset voices. Optional voice cloning stays off by default behind Decision 30 18+ recorded consent."
 distribution:
   linux_free: true
