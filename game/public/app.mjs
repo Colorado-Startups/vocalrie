@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Pure Web Standards Brand v5.10.0 light-only Sample-Mode mini-game for Vocalrie.
+// Pure Web Standards Brand v6.1.0 light-only Sample-Mode mini-game for Vocalrie.
 const AGENT = {"slug":"vocalrie","name":"Vocalrie","modelId":"Zyphra/ZONOS3-Mini","licenceId":"apache-2.0","revenueCapUsd":null,"aiLabelRequired":false,"attributionRequired":false,"miniGame":"Cadence Flight"};
 
 function el(tag, attrs = {}, text) {
