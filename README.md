@@ -11,6 +11,7 @@ Multilingual preset narration (43 languages, 27 presets, Apache-2.0) with Zyphra
 | Licence | `apache-2.0` (`unrestricted`) |
 | Mini-Game | Cadence Flight (Sample Mode `$0`, `0` XP) |
 | Prop | Winged Brass Speaking Horn |
+| 3D Model | `game/public/vocalrie.glb` (`1,360,804` B, `15,757` tris, `Greeting`, `Dance`, `Battle` clips) |
 | Handoffs | vidionys, legallas, linken |
 
 ## Run checks
